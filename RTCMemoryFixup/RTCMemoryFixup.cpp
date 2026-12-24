@@ -215,7 +215,7 @@ void RTCMemoryFixup::ioWrite8(IOService * that, UInt16 offset, UInt8 value, IOMe
     if (write_enabled)
         orgIoWrite8(that, offset, value, map);
     else
-        orgIoRead8(that, value, map);
+        orgIoRead8(that, offset, map);
 }
 
 //==============================================================================
